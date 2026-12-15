@@ -1,6 +1,6 @@
 # The Fridge Texts at 3AM
 
-[![make.fun](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/cryptocollectorid/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/badge.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
+[![make.fun](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 [![Rank](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/cryptocollectorid/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 [![Reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/cryptocollectorid/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be)
 
